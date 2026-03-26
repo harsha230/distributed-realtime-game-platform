@@ -1,9 +1,5 @@
 # Distributed Realtime Game Platform
 
-A resume-ready distributed systems project that demonstrates how to build low-latency multiplayer experiences with event-driven backend services. The platform supports live room creation, real-time gameplay, chat, leaderboards, analytics, and fault-tolerant session recovery using Kafka, Redis, FastAPI, React, and Docker Compose.
-
-## Resume Summary
-
 Built a multiplayer gaming platform with horizontally scalable WebSocket gateways, Kafka-based event streaming, Redis-backed game state, PostgreSQL persistence, and a React client. The system supports multiple game modes, live room coordination, real-time score updates, and resilient reconnection when service instances fail.
 
 ## Key Highlights
